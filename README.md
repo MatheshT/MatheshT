@@ -87,25 +87,6 @@ I treat cybersecurity like competitive chess — anticipating adversary vectors,
 
 ---
 
-## ⚡ `3D INVESTIGATION ARCHITECTURE // MCP SECURITY COPILOT`
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/MatheshT/MatheshT/main/mcp-pipeline.svg" width="100%" alt="Animated 3D MCP Security Copilot Investigation Pipeline" />
-</div>
-
-> **Automate the repetition. Preserve the analyst's control.**
-
-**MCP Security Copilot** connects **Wazuh alerts, VirusTotal threat intelligence, IOC correlation, analyst investigation, and automated incident reporting** in one controlled workflow.
-
-```
-[TELEMETRY INGEST] ──▶ [VIRUSTOTAL ENRICH] ──▶ [SIEM CORRELATION] ──▶ [ANALYST TRIAGE] ──▶ [MITRE REPORT]
-      (Wazuh)               (Threat DB)           (Event Logs)             (MCP AI)             (Playbook)
-```
-
-<br />
-
----
-
 ## 🎮 `INTERACTIVE SOC TERMINAL SIMULATOR`
 
 <details open>
@@ -134,16 +115,6 @@ mathesh@soc-station:~$ ./triage_alert.py --alert-id 5712
 ```
 
 </details>
-
-<br />
-
----
-
-## 📊 `3D OPERATIONS DASHBOARD & DEFENSIVE READINESS`
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/MatheshT/MatheshT/main/ops-dashboard.svg" width="100%" alt="Cybersecurity Operations Dashboard" />
-</div>
 
 <br />
 
@@ -180,46 +151,6 @@ mathesh@soc-station:~$ ./triage_alert.py --alert-id 5712
   Executed network packet capture, security auditing, cryptographic tool implementations, and Python-based defensive tooling.
 - **Reliance Retail Skill Academy** — *Samarth Certification (Ref: `8754843930`)*  
   Professional training in operational coordination and procedural excellence.
-
-<br />
-
----
-
-## 🛠️ `TECHNICAL ARSENAL & TOOLING MATRIX`
-
-<div align="center">
-
-### SOC Operations, Threat Intelligence & SIEM
-![Wazuh](https://img.shields.io/badge/Wazuh_SIEM-00AEEF?style=for-the-badge&logo=wazuh&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![VirusTotal](https://img.shields.io/badge/VirusTotal_API-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-C00000?style=for-the-badge&logo=shield&logoColor=white)
-![Incident Response](https://img.shields.io/badge/Incident_Response-059669?style=for-the-badge)
-![Alert Triage](https://img.shields.io/badge/Alert_Triage-0284C7?style=for-the-badge)
-
-<br />
-
-### Vulnerability Assessment & Penetration Testing (VAPT)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap_Network_Scanner-000000?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark_Packet_Analysis-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-000000?style=for-the-badge)
-![OWASP Top 10](https://img.shields.io/badge/OWASP_Top_10-2563EB?style=for-the-badge)
-
-<br />
-
-### Digital Forensics & Cryptography
-![Autopsy](https://img.shields.io/badge/Autopsy_Forensics-22C55E?style=for-the-badge)
-![Scapy](https://img.shields.io/badge/Scapy_Packet_Crafting-EF4444?style=for-the-badge)
-![Cryptography](https://img.shields.io/badge/AES__256_Cryptography-7C3AED?style=for-the-badge)
-![Memory Forensics](https://img.shields.io/badge/Memory_Forensics-475569?style=for-the-badge)
-
-<br />
-
-### Programming Languages & Operating Systems
-<img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,docker,fastapi,js,java,postgres&theme=dark" alt="Technical Stack" />
-
-</div>
 
 <br />
 
