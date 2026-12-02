@@ -25,11 +25,11 @@
 
 ## 👨‍💻 `EXECUTIVE BIOGRAPHY // MATHESH T`
 
-I am **Mathesh T**, a Cybersecurity Specialist and defensive systems builder pursuing **B.E. in Computer Science and Engineering (Cyber Security) at Sri Shakthi Institute of Engineering and Technology, Coimbatore (2024–2028, Current GPA: 7.7 / 10.0)**. 
+I am **Mathesh T**, a **B.E. in Computer Science and Engineering (Cyber Security)** student at **Sri Shakthi Institute of Engineering and Technology, Coimbatore (2024–2028 | CGPA: 7.70 | No Arrears)**.
 
-Native of **Ramanathapuram, Tamil Nadu** (Address: *2/27S1, Vattan Valasai, Ramanathapuram - 623536*), my work bridges **SOC Alert Triage, Threat Detection Engineering, SIEM Telemetry Correlation (Wazuh / Splunk), Vulnerability Assessment & Penetration Testing (VAPT), and Digital Forensics**.
+Native of **Ramanathapuram, Tamil Nadu** (Address: *2/2751, Vattan Valasai, Ramanathapuram - 623536*), my work bridges **SOC Operations, Digital Forensics & DFIR, Incident Response, Network Security, Networking, Threat Hunting, and VAPT**.
 
-I treat cybersecurity like competitive chess — anticipating adversary vectors, evaluating zero-day attack surfaces, and developing autonomous tools like **`mcp-security-copilot`** that connect Wazuh SIEM telemetry with VirusTotal threat intelligence using the Model Context Protocol (MCP).
+I treat cybersecurity like competitive chess — anticipating adversary vectors, evaluating zero-day attack surfaces, and building tools like **`MCP Security Copilot v2.0`** (Wazuh SIEM, VirusTotal, AbuseIPDB & MCP), **`AegisForensic AI Studio`** (Android ADB & SQLite Carving), and **`AI Sensitive Data Protector`** (Chrome Manifest V3 & Web Crypto DLP).
 
 <div align="center">
 <br />
@@ -45,9 +45,9 @@ I treat cybersecurity like competitive chess — anticipating adversary vectors,
 
 | Education Level / Degree | Institution / School | Duration | Grade / Score | Key Coursework & Focus |
 | :--- | :--- | :---: | :---: | :--- |
-| **B.E. Cyber Security** | **Sri Shakthi Institute of Eng & Tech**, Coimbatore | 2024 – 2028 | **GPA: 7.7 / 10.0** | Network Defense, Cryptography, OS Internals, Ethical Hacking, SIEM |
-| **Higher Secondary (HSC - 12th)** | **Syed Ammal Higher Secondary School**, Ramanathapuram | 2023 – 2024 | **77.17%** | Physics, Chemistry, Mathematics, Computer Science |
-| **SSLC (10th)** | **MGR Matric Higher Secondary School**, Ramanathapuram | 2021 – 2022 | **66.0%** | Science, Mathematics, English, Tamil, Social Science |
+| **B.E. CSE (Cyber Security)** | **Sri Shakthi Institute of Engineering and Technology**, Coimbatore | 2024 – 2028 | **CGPA: 7.70 • No Arrears** | SOC Operations, Network Defense, Cryptography, DFIR, VAPT, SIEM |
+| **Higher Secondary (HSC)** | **Syed Ammal Higher Secondary School**, Ramanathapuram | — | **77.17%** | Mathematics, Computer Science, Physics, Chemistry |
+| **SSLC** | **MGR Matric Higher Secondary School**, Ramanathapuram | — | **66.00%** | Core Sciences, Mathematics, English, Tamil |
 
 <br />
 
@@ -57,8 +57,9 @@ I treat cybersecurity like competitive chess — anticipating adversary vectors,
 
 - ♟️ **Competitive Chess**: Strategic tactical calculation, anticipating multiple adversarial moves ahead, and applying game-theoretic defense to SOC alert triage.
 - 📖 **Science Fiction & Cryptography**: Deep interest in emerging post-quantum cryptographic schemes, autonomous AI defense, and decentralized security.
-- 🗣️ **Languages Known**: **Tamil** (Native / Mother Tongue), **English** (Professional Fluent), and **Hindi** (Conversational).
-- 📍 **Hometown & College**: Ramanathapuram (Home) & Coimbatore (Campus), Tamil Nadu, India.
+- 🗣️ **Languages Known**: **English** (Professional Fluent) and **Tamil** (Native / Mother Tongue).
+- 🎯 **Career Interests**: SOC Operations, Threat Hunting, Digital Forensics, VAPT, and Networking.
+- 📍 **Location**: Ramanathapuram (Home) & Coimbatore (Campus), Tamil Nadu, India.
 
 <br />
 
@@ -74,33 +75,18 @@ I treat cybersecurity like competitive chess — anticipating adversary vectors,
 
 | Standing / Tier | Honor / Competition | Authority / Institution | Verified Technical Impact |
 | :---: | :--- | :--- | :--- |
-| 🥇 | **1st Place Champion** | **Mirage CTF** — Amrita Vishwa Vidyapeetham | Solved high-difficulty challenges across Web Exploitation, Cryptography, and Memory Forensics |
-| 🥈 | **2nd Place Winner** | **HACKNEXT '26 Hackathon** — SNS College, Coimbatore | Architected real-time automated cyber mitigation pipelines under 24hr constraints |
+| 🥇 | **1st Place Champion** | **Mirage CTF** — Amrita Vishwa Vidyapeetham, Chennai | Solved high-difficulty challenges across Web Exploitation, Cryptography, and Memory Forensics |
+| 🥈 | **2nd Place Winner** | **HACKNEXT '26 Hackathon** — SNS College of Technology, Coimbatore | Architected real-time automated cyber mitigation pipelines under 24hr constraints |
+| 🏅 | **6th Place (Global)** | **CSS CTF** — 48-Hour Online Event | Secured 6th Place overall in intensive 48-hour capture-the-flag challenge |
+| 🛡️ | **36th Place (Top 100)** | **UNI6CTF 1.0 International CTF** — Team BitBr34kers, Cyber Hunter Warrior | Ranked Top 100 in international offensive & defensive cyber challenge |
+| 🚩 | **150+ Challenges Solved** | **PicoCTF** — CyLab / Carnegie Mellon University (CMU) | Hands-on mastery across Cryptography, Web Exploitation & Forensics |
 | 🎯 | **Top 30 Finalist** | **Lunar CTF** — Kerala State-Level Contest | Qualified among the top 30 elite collegiate cyber teams across Kerala |
-| 🚩 | **150+ Flags Solved** | **PicoCTF** — CyLab Academy / Carnegie Mellon | Continuous hands-on mastery in Binary Exploitation, Forensics, and Cryptography |
-| 📑 | **Research Publication** | **International Journal of Computer Application (IJCA)** | Published peer-reviewed research (Ref: `IJCA/4243`, ISSN: `2250-1797`, IF: `3.12`) on Data Security |
-| 🛡️ | **Top 100 Merit (Rank 36)** | **UNI6CTF 1.0** — Cyber Hunter Warrior | Awarded Certificate of Achievement to Merit in national-level cybersecurity challenge |
+| 📑 | **Research Publication** | *"Encrypted Medical Prescription & Data Management System"* — **IJCA Journal, Vol 6 (Nov 2025)** | Peer-reviewed publication on encrypted prescription & medical data management (Ref: `IJCA/4243`, ISSN: `2250-1797`) |
 | 🏛️ | **Paper Presentation** | **Coimbatore Institute of Technology (CIT)** | Presented paper on cybersecurity defenses at autonomous Anna University-affiliated institution |
-| 📜 | **Career Essentials** | **Microsoft & LinkedIn Learning** | Global certification in Cybersecurity, Threat & Vulnerability Management (Cert ID: `08b1056dd...`) |
-
-<br />
-
----
-
-## ⚡ `3D INVESTIGATION ARCHITECTURE // MCP SECURITY COPILOT`
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/MatheshT/MatheshT/main/mcp-pipeline.svg" width="100%" alt="Animated 3D MCP Security Copilot Investigation Pipeline" />
-</div>
-
-> **Automate the repetition. Preserve the analyst's control.**
-
-**MCP Security Copilot** connects **Wazuh alerts, VirusTotal threat intelligence, IOC correlation, analyst investigation, and automated incident reporting** in one controlled workflow.
-
-```
-[TELEMETRY INGEST] ──▶ [VIRUSTOTAL ENRICH] ──▶ [SIEM CORRELATION] ──▶ [ANALYST TRIAGE] ──▶ [MITRE REPORT]
-      (Wazuh)               (Threat DB)           (Event Logs)             (MCP AI)             (Playbook)
-```
+| 📜 | **Career Essentials in Cybersecurity** | **Microsoft & LinkedIn Learning** | Global certification covering Threat Management & Incident Response (Credential ID: `08b1056dd037`) |
+| 💼 | **Cybersecurity Engineering Certification** | **CodeAlpha** | Completed security engineering & NIDS deliverables (Credential ID: `CA/DF1/136754`) |
+| 🛡️ | **Applied Security Scripting & VAPT Program** | **SkillCraft Technology & Prodigy InfoTech** | Completed applied security scripting, VAPT automation, and cryptographic tooling |
+| 📜 | **Samarth Professional Certification** | **Reliance Retail Skill Academy (Jun 2024)** | Certified professional training (Ref: `8754843930`) |
 
 <br />
 
@@ -139,26 +125,16 @@ mathesh@soc-station:~$ ./triage_alert.py --alert-id 5712
 
 ---
 
-## 📊 `3D OPERATIONS DASHBOARD & DEFENSIVE READINESS`
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/MatheshT/MatheshT/main/ops-dashboard.svg" width="100%" alt="Cybersecurity Operations Dashboard" />
-</div>
-
-<br />
-
----
-
 ## 🚀 `FLAGSHIP SECURITY REPOSITORIES`
 
 <div align="center">
 
 | Repository | Focus Domain | Key Technologies | Status |
 | :--- | :--- | :--- | :---: |
-| **[PhoneDataRecoveryAI](https://github.com/MatheshT/PhoneDataRecoveryAI)** | AegisForensic AI Mobile Forensics & Artifact Carving Studio | Python FastAPI ADB Forensics SQLite Carving AI Super-Res 3D HUD | 🟢 Flagship Active |
-| **[mcp-security-copilot](https://github.com/MatheshT/mcp-security-copilot)** | AI-Powered SOC Copilot & Alert Triage | `Python` `Wazuh SIEM` `VirusTotal API` `MCP` | 🟢 Flagship Active |
-| **[Medical-prescription-and-sucure-report-](https://github.com/MatheshT/Medical-prescription-and-sucure-report-)** | Healthcare Data Cryptography & Privacy | `Python` `AES-256` `SHA-256` `Integrity Protocol` | 🟢 Active |
-| **[Ai-sensitive-data-protector](https://github.com/MatheshT/Ai-sensitive-data-protector)** | Chrome DLP & PII Redaction for LLMs | `JavaScript` `Chrome Extension APIs` `DLP Heuristics` | 🟢 Published |
+| **[mcp-security-copilot](https://github.com/MatheshT/mcp-security-copilot)** | MCP Security Copilot v2.0 — Autonomous SOC Analyst & SIEM Platform | `Python` `FastAPI` `React` `Wazuh SIEM` `VirusTotal` `AbuseIPDB` `MCP` | 🟢 Flagship Active |
+| **[PhoneDataRecoveryAI](https://github.com/MatheshT/PhoneDataRecoveryAI)** | AegisForensic AI Studio — Enterprise Mobile Forensics & Artifact Carving Suite | `Python` `FastAPI` `Android ADB` `SQLite Carving` `Crypt14` `3D HUD` | 🟢 Flagship Active |
+| **[Ai-sensitive-data-protector](https://github.com/MatheshT/Ai-sensitive-data-protector)** | AI Sensitive Data Protector — Chrome DLP & Privacy Extension | `JavaScript` `Chrome Manifest V3` `Web Crypto` `Regex/Heuristics` | 🟢 Published |
+| **[Medical-prescription-and-sucure-report-](https://github.com/MatheshT/Medical-prescription-and-sucure-report-)** | Encrypted Medical Prescription & Data Management System (IJCA Vol 6, Nov 2025) | `Python` `AES-256` `SHA-256` `Integrity Protocol` | 🟢 Active |
 | **[CodeAlpha_NetworkIDS](https://github.com/MatheshT/CodeAlpha_NetworkIDS)** | Real-time Network Intrusion Detection | `Python` `Scapy` `Packet Inspection` `NIDS` | 🟢 Open Source |
 | **[CodeAlpha_BasicNetworkSniffer](https://github.com/MatheshT/CodeAlpha_BasicNetworkSniffer)** | Socket-Level Network Protocol Analyzer | `Python` `Raw Sockets` `IPv4/TCP/UDP Unpacker` | 🟢 Open Source |
 
@@ -170,56 +146,14 @@ mathesh@soc-station:~$ ./triage_alert.py --alert-id 5712
 
 ## 💼 `VERIFIED INDUSTRY INTERNSHIPS`
 
-- **CodeAlpha** — *Cybersecurity Virtual Intern (Credential ID: `CA/DF1/136754`)*  
-  Engineered practical security utilities including raw socket packet sniffers, a Network Intrusion Detection System (NIDS), and phishing defense training modules.
-- **BCBuzz** — *Cybersecurity Intern (Security Operations)*  
-  Hands-on enterprise threat monitoring, simulated threat hunting exercises, and enterprise log analysis.
-- **SkillCraft Technology** — *Cybersecurity Intern (Applied Scripting & VAPT)*  
-  Conducted applied security research, developed custom automation scripts, and performed vulnerability assessment on web and network targets.
-- **Prodigy Infotech** — *Cybersecurity Intern (Defensive Tooling)*  
-  Executed network packet capture, security auditing, cryptographic tool implementations, and Python-based defensive tooling.
-- **Reliance Retail Skill Academy** — *Samarth Certification (Ref: `8754843930`)*  
+- **BCBUZZ** — *Cyber Guard CMS Penetration Testing Global Program (May 2026)*  
+  Enterprise CMS vulnerability assessment, attack surface monitoring, threat hunting, and enterprise log analysis.
+- **CodeAlpha** — *Cybersecurity Intern (Apr 2026 – Jul 2026 | Credential ID: `CA/DF1/136754`)*  
+  Engineered raw socket packet sniffers, a Network Intrusion Detection System (NIDS), and earned Cybersecurity Engineering Certification.
+- **SkillCraft Technology & Prodigy InfoTech** — *Cybersecurity Interns (Apr 2026 – Jul 2026)*  
+  Completed Applied Security Scripting & VAPT Program, automated web/network scanning tools, packet capture, and cryptographic implementations.
+- **Reliance Retail Skill Academy** — *Samarth Professional Certification (Jun 2024 | Ref: `8754843930`)*  
   Professional training in operational coordination and procedural excellence.
-
-<br />
-
----
-
-## 🛠️ `TECHNICAL ARSENAL & TOOLING MATRIX`
-
-<div align="center">
-
-### SOC Operations, Threat Intelligence & SIEM
-![Wazuh](https://img.shields.io/badge/Wazuh_SIEM-00AEEF?style=for-the-badge&logo=wazuh&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
-![VirusTotal](https://img.shields.io/badge/VirusTotal_API-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-C00000?style=for-the-badge&logo=shield&logoColor=white)
-![Incident Response](https://img.shields.io/badge/Incident_Response-059669?style=for-the-badge)
-![Alert Triage](https://img.shields.io/badge/Alert_Triage-0284C7?style=for-the-badge)
-
-<br />
-
-### Vulnerability Assessment & Penetration Testing (VAPT)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap_Network_Scanner-000000?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark_Packet_Analysis-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-000000?style=for-the-badge)
-![OWASP Top 10](https://img.shields.io/badge/OWASP_Top_10-2563EB?style=for-the-badge)
-
-<br />
-
-### Digital Forensics & Cryptography
-![Autopsy](https://img.shields.io/badge/Autopsy_Forensics-22C55E?style=for-the-badge)
-![Scapy](https://img.shields.io/badge/Scapy_Packet_Crafting-EF4444?style=for-the-badge)
-![Cryptography](https://img.shields.io/badge/AES__256_Cryptography-7C3AED?style=for-the-badge)
-![Memory Forensics](https://img.shields.io/badge/Memory_Forensics-475569?style=for-the-badge)
-
-<br />
-
-### Programming Languages & Operating Systems
-<img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,docker,fastapi,js,java,postgres&theme=dark" alt="Technical Stack" />
-
-</div>
 
 <br />
 
