@@ -150,7 +150,7 @@ mathesh@soc-station:~$ ./triage_alert.py --alert-id 5712
   Enterprise CMS vulnerability assessment, attack surface monitoring, threat hunting, and enterprise log analysis.
 - **CodeAlpha** — *Cybersecurity Intern (Apr 2026 – Jul 2026 | Credential ID: `CA/DF1/136754`)*  
   Engineered raw socket packet sniffers, a Network Intrusion Detection System (NIDS), and earned Cybersecurity Engineering Certification.
-- **SkillCraft Technology & Prodigy InfoTech** — *Cybersecurity Interns (Apr 2026 – Jul 2026)*  
+- **SkillCraft Technology & Prodigy InfoTech** — *Cybersecurity Intern (Apr 2026 – Jul 2026)*  
   Completed Applied Security Scripting & VAPT Program, automated web/network scanning tools, packet capture, and cryptographic implementations.
 - **Reliance Retail Skill Academy** — *Samarth Professional Certification (Jun 2024 | Ref: `8754843930`)*  
   Professional training in operational coordination and procedural excellence.
