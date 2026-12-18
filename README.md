@@ -76,7 +76,7 @@ I treat cybersecurity like competitive chess — anticipating adversary vectors,
 | Standing / Tier | Honor / Competition | Authority / Institution | Verified Technical Impact |
 | :---: | :--- | :--- | :--- |
 | 🥇 | **1st Place Champion** | **Mirage CTF** — Amrita Vishwa Vidyapeetham, Chennai | Solved high-difficulty challenges across Web Exploitation, Cryptography, and Memory Forensics |
-| 🥈 | **2nd Place Winner** | **HACKNEXT '26 Hackathon** — SNS College of Technology, Coimbatore | Architected real-time automated cyber mitigation pipelines under 24hr constraints |
+| 🥈 | **2nd Place Winner** | **HACKNEXT '26 Hackathon** — SNS College of Technology, Coimbatore | Architected real-time automated cyber mitigation pipelines under 24-hour constraints |
 | 🏅 | **6th Place (Global)** | **CSS CTF** — 48-Hour Online Event | Secured 6th Place overall in intensive 48-hour capture-the-flag challenge |
 | 🛡️ | **36th Place (Top 100)** | **UNI6CTF 1.0 International CTF** — Team BitBr34kers, Cyber Hunter Warrior | Ranked Top 100 in international offensive & defensive cyber challenge |
 | 🚩 | **150+ Challenges Solved** | **PicoCTF** — CyLab / Carnegie Mellon University (CMU) | Hands-on mastery across Cryptography, Web Exploitation & Forensics |
