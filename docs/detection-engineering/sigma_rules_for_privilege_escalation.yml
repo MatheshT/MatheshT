@@ -9,8 +9,8 @@ logsource:
 detection:
   selection:
     Image|endswith:
-      - '\\cmd.exe'
-      - '\\powershell.exe'
-    ParentImage|endswith: '\\services.exe'
+      - '\cmd.exe'
+      - '\powershell.exe'
+    ParentImage|endswith: '\services.exe'
   condition: selection
 level: high
