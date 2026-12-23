@@ -1,69 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 296" font-family="Trebuchet MS,Verdana,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 296" font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
   <style>
-    .scan { animation: scanX 4.8s linear infinite; }
-    .pulse { animation: pDot 2.2s ease-in-out infinite; }
+    .scan { animation: scanX 4.5s linear infinite; }
+    .blink { animation: b 1.1s steps(2,start) infinite; }
     @keyframes scanX { 0% { transform: translateX(-220px); } 100% { transform: translateX(940px); } }
-    @keyframes pDot { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes b { to { visibility: hidden; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
-    <linearGradient id="pBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#070420"/><stop offset="100%" stop-color="#1e0e47"/>
-    </linearGradient>
     <linearGradient id="sGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#27e8ff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#27e8ff" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#ff4fd8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#A3FF12" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A3FF12" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#A3FF12" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="pClip"><rect width="900" height="296" rx="14"/></clipPath>
+    <clipPath id="pClip"><rect width="900" height="296" rx="0"/></clipPath>
   </defs>
   <g clip-path="url(#pClip)">
-    <rect width="900" height="296" fill="url(#pBg)"/>
-    <rect x="2" y="2" width="896" height="292" rx="12" fill="none" stroke="#27e8ff" stroke-opacity="0.45" stroke-width="2"/>
-    <rect class="scan" x="0" y="0" width="220" height="2.5" fill="url(#sGrad)"/>
-    <circle class="pulse" cx="26" cy="24" r="5" fill="#27e8ff"/>
-    <text x="42" y="29" fill="#27e8ff" font-size="13" font-weight="800" letter-spacing="2">⚔️ EPISODE I — GEAR FORGED // FLAGSHIP PROJECTS</text>
+    <rect width="900" height="296" fill="#0D1117"/>
+    <rect x="1.5" y="1.5" width="897" height="293" rx="0" fill="none" stroke="#E6EDF3" stroke-width="2"/>
+    <rect class="scan" x="0" y="0" width="220" height="3" fill="url(#sGrad)"/>
+    <text x="20" y="28" fill="#A3FF12" font-size="12.5" font-weight="800" letter-spacing="1">root@mathesh-soc:~/projects# ls -la --flagship <tspan class="blink">█</tspan></text>
 
     <!-- Card 1 -->
-    <rect x="18" y="44" width="280" height="110" rx="10" fill="#120a35" stroke="#27e8ff" stroke-width="1.6"/>
-    <text x="32" y="66" fill="#fffdf5" font-size="13.5" font-weight="800">MCP Security Copilot</text>
-    <text x="32" y="84" fill="#c9c2e8" font-size="11">Autonomous SOC analyst &amp; SIEM triage</text>
-    <text x="32" y="100" fill="#c9c2e8" font-size="11">copilot with VirusTotal &amp; AbuseIPDB</text>
-    <text x="32" y="138" fill="#27e8ff" font-size="10.5" font-weight="700">Python · FastAPI · React · Wazuh · MCP</text>
+    <rect x="18" y="44" width="280" height="110" rx="0" fill="#161B22" stroke="#E6EDF3" stroke-width="1.8"/>
+    <text x="30" y="66" fill="#E6EDF3" font-size="12.5" font-weight="800">[01] MCP_SECURITY_COPILOT</text>
+    <text x="30" y="84" fill="#8C8C8C" font-size="10.5">&gt; Autonomous SOC &amp; SIEM triage</text>
+    <text x="30" y="100" fill="#8C8C8C" font-size="10.5">&gt; VirusTotal + AbuseIPDB MCP</text>
+    <text x="30" y="138" fill="#A3FF12" font-size="10" font-weight="700">Python · FastAPI · React · Wazuh</text>
 
     <!-- Card 2 -->
-    <rect x="310" y="44" width="280" height="110" rx="10" fill="#120a35" stroke="#ff4fd8" stroke-width="1.6"/>
-    <text x="324" y="66" fill="#fffdf5" font-size="13.5" font-weight="800">AegisForensic AI Studio</text>
-    <text x="324" y="84" fill="#c9c2e8" font-size="11">Android ADB acquisition, SQLite/JPEG</text>
-    <text x="324" y="100" fill="#c9c2e8" font-size="11">carving &amp; AI super-resolution</text>
-    <text x="324" y="138" fill="#ff9de6" font-size="10.5" font-weight="700">Python · FastAPI · ADB · SQLite · OpenCV</text>
+    <rect x="310" y="44" width="280" height="110" rx="0" fill="#161B22" stroke="#E6EDF3" stroke-width="1.8"/>
+    <text x="322" y="66" fill="#E6EDF3" font-size="12.5" font-weight="800">[02] AEGIS_FORENSIC_AI</text>
+    <text x="322" y="84" fill="#8C8C8C" font-size="10.5">&gt; Android ADB + SQLite carving</text>
+    <text x="322" y="100" fill="#8C8C8C" font-size="10.5">&gt; JPEG carver + AI super-res</text>
+    <text x="322" y="138" fill="#A3FF12" font-size="10" font-weight="700">Python · FastAPI · ADB · OpenCV</text>
 
     <!-- Card 3 -->
-    <rect x="602" y="44" width="280" height="110" rx="10" fill="#120a35" stroke="#ffd23f" stroke-width="1.6"/>
-    <text x="616" y="66" fill="#fffdf5" font-size="13.5" font-weight="800">AI Sensitive Data Protector</text>
-    <text x="616" y="84" fill="#c9c2e8" font-size="11">Chrome extension for real-time LLM</text>
-    <text x="616" y="100" fill="#c9c2e8" font-size="11">DLP &amp; PII redaction</text>
-    <text x="616" y="138" fill="#ffd23f" font-size="10.5" font-weight="700">JavaScript · Manifest V3 · Web Crypto</text>
+    <rect x="602" y="44" width="280" height="110" rx="0" fill="#161B22" stroke="#E6EDF3" stroke-width="1.8"/>
+    <text x="614" y="66" fill="#E6EDF3" font-size="12.5" font-weight="800">[03] DATA_PROTECTOR_DLP</text>
+    <text x="614" y="84" fill="#8C8C8C" font-size="10.5">&gt; Chrome extension for LLM DLP</text>
+    <text x="614" y="100" fill="#8C8C8C" font-size="10.5">&gt; Real-time PII redaction guard</text>
+    <text x="614" y="138" fill="#A3FF12" font-size="10" font-weight="700">JS · Manifest V3 · Web Crypto</text>
 
     <!-- Card 4 -->
-    <rect x="18" y="168" width="280" height="110" rx="10" fill="#120a35" stroke="#ff4fd8" stroke-width="1.6"/>
-    <text x="32" y="190" fill="#fffdf5" font-size="13.5" font-weight="800">Encrypted Medical System</text>
-    <text x="32" y="208" fill="#c9c2e8" font-size="11">Healthcare cryptography &amp; integrity</text>
-    <text x="32" y="224" fill="#c9c2e8" font-size="11">verification (IJCA Vol 6)</text>
-    <text x="32" y="262" fill="#ff9de6" font-size="10.5" font-weight="700">Python · AES-256 · SHA-256</text>
+    <rect x="18" y="168" width="280" height="110" rx="0" fill="#161B22" stroke="#E6EDF3" stroke-width="1.8"/>
+    <text x="30" y="190" fill="#E6EDF3" font-size="12.5" font-weight="800">[04] ENCRYPTED_MEDICAL_SYS</text>
+    <text x="30" y="208" fill="#8C8C8C" font-size="10.5">&gt; Healthcare cryptography &amp;</text>
+    <text x="30" y="224" fill="#8C8C8C" font-size="10.5">&gt; integrity proof (IJCA Vol 6)</text>
+    <text x="30" y="262" fill="#A3FF12" font-size="10" font-weight="700">Python · AES-256 · SHA-256</text>
 
     <!-- Card 5 -->
-    <rect x="310" y="168" width="280" height="110" rx="10" fill="#120a35" stroke="#ffd23f" stroke-width="1.6"/>
-    <text x="324" y="190" fill="#fffdf5" font-size="13.5" font-weight="800">RingMind (CallAssistant)</text>
-    <text x="324" y="208" fill="#c9c2e8" font-size="11">Offline AI call receptionist, spam</text>
-    <text x="324" y="224" fill="#c9c2e8" font-size="11">shield &amp; UPI credit parser</text>
-    <text x="324" y="262" fill="#ffd23f" font-size="10.5" font-weight="700">Kotlin 2.0 · Compose · Room v5 · JUnit</text>
+    <rect x="310" y="168" width="280" height="110" rx="0" fill="#161B22" stroke="#E6EDF3" stroke-width="1.8"/>
+    <text x="322" y="190" fill="#E6EDF3" font-size="12.5" font-weight="800">[05] RINGMIND_ASSISTANT</text>
+    <text x="322" y="208" fill="#8C8C8C" font-size="10.5">&gt; Offline AI call receptionist,</text>
+    <text x="322" y="224" fill="#8C8C8C" font-size="10.5">&gt; spam shield &amp; UPI parser</text>
+    <text x="322" y="262" fill="#A3FF12" font-size="10" font-weight="700">Kotlin 2.0 · Compose · Room · JUnit</text>
 
     <!-- Card 6 -->
-    <rect x="602" y="168" width="280" height="110" rx="10" fill="#120a35" stroke="#27e8ff" stroke-width="1.6"/>
-    <text x="616" y="190" fill="#fffdf5" font-size="13.5" font-weight="800">Network IDS &amp; Sniffer</text>
-    <text x="616" y="208" fill="#c9c2e8" font-size="11">Custom Snort 3 detection rules +</text>
-    <text x="616" y="224" fill="#c9c2e8" font-size="11">Scapy CLI packet logger with tests</text>
-    <text x="616" y="262" fill="#27e8ff" font-size="10.5" font-weight="700">Snort 3 · Python · Scapy · unittest</text>
+    <rect x="602" y="168" width="280" height="110" rx="0" fill="#161B22" stroke="#E6EDF3" stroke-width="1.8"/>
+    <text x="614" y="190" fill="#E6EDF3" font-size="12.5" font-weight="800">[06] SNORT_IDS_AND_SNIFFER</text>
+    <text x="614" y="208" fill="#8C8C8C" font-size="10.5">&gt; Custom Snort 3 detection rules</text>
+    <text x="614" y="224" fill="#8C8C8C" font-size="10.5">&gt; + Scapy CLI logger with tests</text>
+    <text x="614" y="262" fill="#A3FF12" font-size="10" font-weight="700">Snort 3 · Python · Scapy · unittest</text>
   </g>
 </svg>
