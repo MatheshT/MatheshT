@@ -15,12 +15,11 @@
 
 <p align="center"><img src="https://skillicons.dev/icons?i=kali,ubuntu,linux,python,bash,js,fastapi,react,docker,git&perline=10" alt="Kali, Ubuntu, Linux, Python, Bash, JavaScript, FastAPI, React, Docker, Git"></p>
 
-<p align="center">
-  <b>⚡ SECURITY STACK:</b> <code>Wazuh SIEM</code> · <code>Splunk</code> · <code>Sigma Rules</code> · <code>Snort 3</code> · <code>Burp Suite</code> · <code>Nmap</code> · <code>Wireshark</code> · <code>Metasploit</code> · <code>Autopsy</code> · <code>Scapy</code><br/>
-  <b>🎯 SPECIALIZATION:</b> <i>SOC Alert Triage · Detection Engineering · Digital Forensics (DFIR) · Incident Response · VAPT · Network Security</i>
-</p>
+<p align="center"><img src="./anime-arsenal.svg" width="100%" alt="Security Stack and Specialization HUD"></p>
 
 <p align="center"><img src="./anime-divider.svg" width="100%" alt="Story Arcs and Security Arsenal"></p>
+
+<p align="center"><img src="./anime-arcs.svg" width="100%" alt="Anime Story Arcs Episode Grid"></p>
 
 <details open><summary><b>⚔️ EPISODE I — GEAR FORGED (FLAGSHIP PROJECTS)</b></summary>
 
