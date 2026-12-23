@@ -47,7 +47,7 @@
     <rect class="slash" x="0" y="0" width="180" height="3" fill="url(#slashGrad)"/>
     <rect class="slash" x="0" y="107" width="180" height="3" fill="url(#slashGrad)"/>
     <!-- Typography -->
-    <text class="glow" x="450" y="38" text-anchor="middle" fill="#ffd23f" font-size="12" font-weight="800" letter-spacing="4">つづく // TO BE CONTINUED</text>
+    <text class="glow" x="450" y="38" text-anchor="middle" fill="#ffd23f" font-size="12" font-weight="800" letter-spacing="4">NEXT EPISODE // TO BE CONTINUED</text>
     <text x="450" y="66" text-anchor="middle" fill="#fffdf5" font-size="21" font-weight="800" letter-spacing="2">“TO BUILD AN EFFECTIVE DEFENSE, THINK LIKE THE ADVERSARY.”</text>
     <text x="450" y="90" text-anchor="middle" fill="#27e8ff" font-size="12" font-weight="700" letter-spacing="2.5">MATHESH T // SOC ANALYST • DFIR • DETECTION ENGINEERING</text>
   </g>

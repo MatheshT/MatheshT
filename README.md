@@ -23,6 +23,8 @@
 
 <details open><summary><b>⚔️ EPISODE I — GEAR FORGED (FLAGSHIP PROJECTS)</b></summary>
 
+<p align="center"><img src="./ep1-projects.svg" width="100%" alt="Episode I Flagship Projects"></p>
+
 | Project | Focus | Key Stack |
 | :--- | :--- | :--- |
 | **[MCP Security Copilot](https://github.com/MatheshT/mcp-security-copilot)** | Autonomous SOC analyst & SIEM triage copilot | `Python` `FastAPI` `React` `Wazuh SIEM` `VirusTotal` `AbuseIPDB` `MCP` |
@@ -36,12 +38,16 @@
 
 <details open><summary><b>🎓 EPISODE II — ORIGIN &amp; EDUCATION</b></summary>
 
+<p align="center"><img src="./ep2-education.svg" width="100%" alt="Episode II Origin and Education"></p>
+
 - **B.E. CSE (Cyber Security)** — Sri Shakthi Institute of Engineering and Technology, Coimbatore (2024–2028) · **CGPA: 7.70** *(No Arrears)*
 - **Core coursework:** Network Defense, Cryptography, OS Internals, Ethical Hacking, DFIR, VAPT, SIEM Telemetry
 
 </details>
 
 <details><summary><b>🏆 EPISODE III — TOURNAMENT ARC (CTFs, HACKATHONS &amp; RESEARCH)</b></summary>
+
+<p align="center"><img src="./ep3-tournament.svg" width="100%" alt="Episode III Tournament Arc"></p>
 
 - **🥇 1st Place Champion** — *Mirage CTF*, Amrita Vishwa Vidyapeetham, Chennai (Web Exploitation, Cryptography, Memory Forensics)
 - **🥈 2nd Place Winner** — *HACKNEXT '26 Hackathon*, SNS College of Technology, Coimbatore (24-hour automated cyber mitigation pipeline)
@@ -56,6 +62,8 @@
 
 <details><summary><b>🥋 EPISODE IV — TRAINING ARC (INTERNSHIPS &amp; CERTIFICATIONS)</b></summary>
 
+<p align="center"><img src="./ep4-training.svg" width="100%" alt="Episode IV Training Arc"></p>
+
 - **BCBUZZ** — Cyber Guard CMS Penetration Testing Global Program (May 2026): CMS VAPT, attack surface monitoring, threat hunting
 - **CodeAlpha** — Cybersecurity Intern (Apr–Jul 2026, Credential ID: `CA/DF1/136754`): Snort 3 IDS rules, Scapy packet sniffer, phishing awareness
 - **SkillCraft Technology & Prodigy InfoTech** — Cybersecurity Intern (Apr–Jul 2026): applied security scripting, VAPT automation, cryptography tooling
@@ -65,6 +73,8 @@
 </details>
 
 <details open><summary><b>📜 EPISODE V — PLAYBOOKS, DETECTION RULES &amp; TOOLING</b></summary>
+
+<p align="center"><img src="./ep5-arsenal.svg" width="100%" alt="Episode V Playbooks Detection Rules and Tooling"></p>
 
 - **Operations & Defense:** [SOC Playbooks (10)](./docs/soc-playbooks/) · [Detection Engineering (Sigma, Wazuh, MITRE)](./docs/detection-engineering/) · [Cloud Security (3)](./docs/cloud-security/)
 - **Offensive & Analysis:** [VAPT Assessments (5)](./docs/vapt-assessments/) · [CTF Write-ups (9)](./docs/ctf-writeups/) · [Reverse Engineering (3)](./docs/reverse-engineering/)
