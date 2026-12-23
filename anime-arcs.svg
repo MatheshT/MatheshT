@@ -48,32 +48,23 @@
   <rect x="628" y="86" width="250" height="6" rx="3" fill="#140c34"/>
   <rect class="bar" x="628" y="86" width="240" height="6" rx="3" fill="#ffd23f"/>
 
-  <!-- EP 04 -->
-  <rect x="2" y="120" width="288" height="106" rx="12" fill="url(#cardBg)" stroke="#ff4fd8" stroke-width="2"/>
+  <!-- EP 04 (wide) -->
+  <rect x="2" y="120" width="440" height="106" rx="12" fill="url(#cardBg)" stroke="#ff4fd8" stroke-width="2"/>
   <circle class="pulse" cx="22" cy="142" r="4.5" fill="#ff4fd8"/>
   <text x="34" y="146" fill="#ff4fd8" font-size="11" font-weight="800" letter-spacing="1.5">EP.04 // TRAINING ARC</text>
-  <text x="20" y="170" fill="#fffdf5" font-size="14" font-weight="800">4 Internships &amp; Certs</text>
-  <text x="20" y="190" fill="#c9c2e8" font-size="11">BCBUZZ · CodeAlpha · SkillCraft · Microsoft</text>
-  <rect x="20" y="204" width="250" height="6" rx="3" fill="#140c34"/>
-  <rect class="bar" x="20" y="204" width="220" height="6" rx="3" fill="#ff4fd8"/>
+  <text x="20" y="170" fill="#fffdf5" font-size="14" font-weight="800">4 Industry Internships &amp; Certifications</text>
+  <text x="20" y="190" fill="#c9c2e8" font-size="11">BCBUZZ · CodeAlpha · SkillCraft &amp; Prodigy · Microsoft · Reliance</text>
+  <rect x="20" y="204" width="404" height="6" rx="3" fill="#140c34"/>
+  <rect class="bar" x="20" y="204" width="355" height="6" rx="3" fill="#ff4fd8"/>
 
-  <!-- EP 05 -->
-  <rect x="306" y="120" width="288" height="106" rx="12" fill="url(#cardBg)" stroke="#27e8ff" stroke-width="2"/>
-  <circle class="pulse" cx="326" cy="142" r="4.5" fill="#27e8ff"/>
-  <text x="338" y="146" fill="#27e8ff" font-size="11" font-weight="800" letter-spacing="1.5">EP.05 // ARSENAL DOCS</text>
-  <text x="324" y="170" fill="#fffdf5" font-size="14" font-weight="800">51 Docs · 7 Scripts · 7 Tests</text>
-  <text x="324" y="190" fill="#c9c2e8" font-size="11">SOC Playbooks · Sigma/Wazuh · VAPT · DFIR</text>
-  <rect x="324" y="204" width="250" height="6" rx="3" fill="#140c34"/>
-  <rect class="bar" x="324" y="204" width="235" height="6" rx="3" fill="#27e8ff"/>
-
-  <!-- EP 06 -->
-  <rect x="610" y="120" width="288" height="106" rx="12" fill="url(#cardBg)" stroke="#ffd23f" stroke-width="2"/>
-  <circle class="pulse" cx="630" cy="142" r="4.5" fill="#ffd23f"/>
-  <text x="642" y="146" fill="#ffd23f" font-size="11" font-weight="800" letter-spacing="1.5">EP.06 // LIVE TELEMETRY</text>
-  <text x="628" y="170" fill="#fffdf5" font-size="14" font-weight="800">Live Stats &amp; Streak HUD</text>
-  <text x="628" y="190" fill="#c9c2e8" font-size="11">Pull Shark x2 (Bronze) · Quickdraw</text>
-  <rect x="628" y="204" width="250" height="6" rx="3" fill="#140c34"/>
-  <rect class="bar" x="628" y="204" width="215" height="6" rx="3" fill="#ffd23f"/>
+  <!-- EP 05 (wide) -->
+  <rect x="458" y="120" width="440" height="106" rx="12" fill="url(#cardBg)" stroke="#ffd23f" stroke-width="2"/>
+  <circle class="pulse" cx="478" cy="142" r="4.5" fill="#ffd23f"/>
+  <text x="490" y="146" fill="#ffd23f" font-size="11" font-weight="800" letter-spacing="1.5">EP.05 // LIVE TELEMETRY</text>
+  <text x="476" y="170" fill="#fffdf5" font-size="14" font-weight="800">GitHub Stats, Streak &amp; Achievements HUD</text>
+  <text x="476" y="190" fill="#c9c2e8" font-size="11">Pull Shark x2 (Bronze) · Quickdraw · Live Activity Metrics</text>
+  <rect x="476" y="204" width="404" height="6" rx="3" fill="#140c34"/>
+  <rect class="bar" x="476" y="204" width="365" height="6" rx="3" fill="#ffd23f"/>
 
   <!-- Filler Episode strip -->
   <rect x="2" y="236" width="896" height="26" rx="8" fill="#130b38" stroke="#ff4fd8" stroke-opacity="0.55" stroke-width="1.5"/>
