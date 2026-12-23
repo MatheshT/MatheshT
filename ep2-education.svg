@@ -1,30 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" font-family="Trebuchet MS,Verdana,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
   <style>
     .scan { animation: scanX 4.2s linear infinite; }
-    .pulse { animation: pDot 2s ease-in-out infinite; }
+    .blink { animation: b 1.1s steps(2,start) infinite; }
     @keyframes scanX { 0% { transform: translateX(-200px); } 100% { transform: translateX(940px); } }
-    @keyframes pDot { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes b { to { visibility: hidden; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
-    <linearGradient id="e2Bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#070420"/><stop offset="100%" stop-color="#25104f"/>
-    </linearGradient>
     <linearGradient id="e2Scan" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ff4fd8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ff4fd8" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#27e8ff" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#A3FF12" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A3FF12" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#A3FF12" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="e2Clip"><rect width="900" height="108" rx="14"/></clipPath>
+    <clipPath id="e2Clip"><rect width="900" height="108" rx="0"/></clipPath>
   </defs>
   <g clip-path="url(#e2Clip)">
-    <rect width="900" height="108" fill="url(#e2Bg)"/>
-    <rect x="2" y="2" width="896" height="104" rx="12" fill="none" stroke="#ff4fd8" stroke-opacity="0.5" stroke-width="2"/>
-    <rect class="scan" x="0" y="0" width="200" height="2.5" fill="url(#e2Scan)"/>
-    <circle class="pulse" cx="26" cy="24" r="5" fill="#ff4fd8"/>
-    <text x="42" y="29" fill="#ff4fd8" font-size="13" font-weight="800" letter-spacing="2">🎓 EPISODE II — ORIGIN &amp; EDUCATION</text>
-    <text x="24" y="58" fill="#fffdf5" font-size="15.5" font-weight="800">B.E. CSE (Cyber Security) — Sri Shakthi Institute of Engineering and Technology, Coimbatore</text>
-    <text x="24" y="82" fill="#27e8ff" font-size="12.5" font-weight="700">2024 – 2028  ·  CGPA: 7.70 (No Arrears)</text>
-    <text x="310" y="82" fill="#c9c2e8" font-size="11.5">Coursework: Network Defense · Cryptography · OS Internals · Ethical Hacking · DFIR · VAPT · SIEM</text>
+    <rect width="900" height="108" fill="#0D1117"/>
+    <rect x="1.5" y="1.5" width="897" height="105" rx="0" fill="none" stroke="#E6EDF3" stroke-width="2"/>
+    <rect class="scan" x="0" y="0" width="200" height="3" fill="url(#e2Scan)"/>
+    <text x="24" y="28" fill="#A3FF12" font-size="12.5" font-weight="800" letter-spacing="1">root@mathesh-soc:~$ cat /var/log/education.log <tspan class="blink">█</tspan></text>
+    <text x="24" y="56" fill="#E6EDF3" font-size="14" font-weight="800">&gt; B.E. CSE (Cyber Security) — Sri Shakthi Institute of Engineering &amp; Technology</text>
+    <text x="24" y="82" fill="#A3FF12" font-size="12" font-weight="700">[2024–2028] CGPA: 7.70 (No Arrears)</text>
+    <text x="310" y="82" fill="#8C8C8C" font-size="11">Network Defense · Crypto · OS Internals · DFIR · VAPT · SIEM</text>
   </g>
 </svg>

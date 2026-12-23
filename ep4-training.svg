@@ -1,48 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" font-family="Trebuchet MS,Verdana,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
   <style>
     .scan { animation: scanX 4.5s linear infinite; }
-    .pulse { animation: pDot 2.1s ease-in-out infinite; }
+    .blink { animation: b 1.1s steps(2,start) infinite; }
     @keyframes scanX { 0% { transform: translateX(-200px); } 100% { transform: translateX(940px); } }
-    @keyframes pDot { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes b { to { visibility: hidden; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
-    <linearGradient id="e4Bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#070420"/><stop offset="100%" stop-color="#22114b"/>
-    </linearGradient>
     <linearGradient id="e4Scan" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ff4fd8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ff4fd8" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#27e8ff" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#A3FF12" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A3FF12" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#A3FF12" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="e4Clip"><rect width="900" height="176" rx="14"/></clipPath>
+    <clipPath id="e4Clip"><rect width="900" height="176" rx="0"/></clipPath>
   </defs>
   <g clip-path="url(#e4Clip)">
-    <rect width="900" height="176" fill="url(#e4Bg)"/>
-    <rect x="2" y="2" width="896" height="172" rx="12" fill="none" stroke="#ff4fd8" stroke-opacity="0.5" stroke-width="2"/>
-    <rect class="scan" x="0" y="0" width="200" height="2.5" fill="url(#e4Scan)"/>
-    <circle class="pulse" cx="26" cy="24" r="5" fill="#ff4fd8"/>
-    <text x="42" y="29" fill="#ff4fd8" font-size="13" font-weight="800" letter-spacing="2">🥋 EPISODE IV — TRAINING ARC // INTERNSHIPS &amp; CERTIFICATIONS</text>
-    <g font-size="11.5">
-      <rect x="18" y="44" width="424" height="52" rx="8" fill="#130b38" stroke="#27e8ff" stroke-width="1.4"/>
-      <text x="32" y="66" fill="#27e8ff" font-weight="800">BCBUZZ — Cyber Guard CMS Pentesting (May 2026)</text>
-      <text x="32" y="84" fill="#c9c2e8" font-size="10.5">CMS VAPT · Attack Surface Monitoring · Threat Hunting</text>
+    <rect width="900" height="176" fill="#0D1117"/>
+    <rect x="1.5" y="1.5" width="897" height="173" rx="0" fill="none" stroke="#E6EDF3" stroke-width="2"/>
+    <rect class="scan" x="0" y="0" width="200" height="3" fill="url(#e4Scan)"/>
+    <text x="20" y="28" fill="#A3FF12" font-size="12.5" font-weight="800" letter-spacing="1">root@mathesh-soc:~$ grep -i "cert|intern" /etc/credentials.db <tspan class="blink">█</tspan></text>
+    <g font-size="11">
+      <rect x="18" y="44" width="424" height="52" rx="0" fill="#161B22" stroke="#E6EDF3" stroke-width="1.6"/>
+      <text x="32" y="66" fill="#E6EDF3" font-weight="800">BCBUZZ — Cyber Guard CMS Pentesting (May 2026)</text>
+      <text x="32" y="84" fill="#8C8C8C" font-size="10">&gt; CMS VAPT · Attack Surface · Threat Hunting</text>
 
-      <rect x="458" y="44" width="424" height="52" rx="8" fill="#130b38" stroke="#ffd23f" stroke-width="1.4"/>
-      <text x="472" y="66" fill="#ffd23f" font-weight="800">CodeAlpha — Cybersecurity Intern (Apr–Jul 2026)</text>
-      <text x="472" y="84" fill="#c9c2e8" font-size="10.5">Snort 3 IDS · Scapy Sniffer · ID: CA/DF1/136754</text>
+      <rect x="458" y="44" width="424" height="52" rx="0" fill="#161B22" stroke="#E6EDF3" stroke-width="1.6"/>
+      <text x="472" y="66" fill="#A3FF12" font-weight="800">CodeAlpha — Cybersecurity Intern (Apr–Jul 2026)</text>
+      <text x="472" y="84" fill="#8C8C8C" font-size="10">&gt; Snort 3 IDS · Scapy Sniffer · ID: CA/DF1/136754</text>
 
-      <rect x="18" y="108" width="280" height="52" rx="8" fill="#130b38" stroke="#ff4fd8" stroke-width="1.4"/>
-      <text x="30" y="130" fill="#ff9de6" font-weight="800">SkillCraft &amp; Prodigy InfoTech</text>
-      <text x="30" y="148" fill="#c9c2e8" font-size="10.5">Security Scripting · VAPT · Crypto</text>
+      <rect x="18" y="108" width="280" height="52" rx="0" fill="#161B22" stroke="#E6EDF3" stroke-width="1.6"/>
+      <text x="30" y="130" fill="#E6EDF3" font-weight="800">SkillCraft &amp; Prodigy</text>
+      <text x="30" y="148" fill="#8C8C8C" font-size="10">&gt; Scripting · VAPT · Crypto</text>
 
-      <rect x="310" y="108" width="280" height="52" rx="8" fill="#130b38" stroke="#27e8ff" stroke-width="1.4"/>
-      <text x="322" y="130" fill="#fffdf5" font-weight="800">Microsoft &amp; LinkedIn Learning</text>
-      <text x="322" y="148" fill="#c9c2e8" font-size="10.5">Career Essentials · ID: 08b1056dd037</text>
+      <rect x="310" y="108" width="280" height="52" rx="0" fill="#161B22" stroke="#E6EDF3" stroke-width="1.6"/>
+      <text x="322" y="130" fill="#E6EDF3" font-weight="800">Microsoft &amp; LinkedIn</text>
+      <text x="322" y="148" fill="#8C8C8C" font-size="10">&gt; Career Essentials · 08b1056dd037</text>
 
-      <rect x="602" y="108" width="280" height="52" rx="8" fill="#130b38" stroke="#ffd23f" stroke-width="1.4"/>
-      <text x="614" y="130" fill="#fffdf5" font-weight="800">Reliance Retail Skill Academy</text>
-      <text x="614" y="148" fill="#c9c2e8" font-size="10.5">Samarth Cert · Ref: 8754843930</text>
+      <rect x="602" y="108" width="280" height="52" rx="0" fill="#161B22" stroke="#E6EDF3" stroke-width="1.6"/>
+      <text x="614" y="130" fill="#E6EDF3" font-weight="800">Reliance Retail Academy</text>
+      <text x="614" y="148" fill="#8C8C8C" font-size="10">&gt; Samarth Cert · Ref: 8754843930</text>
     </g>
   </g>
 </svg>

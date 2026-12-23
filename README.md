@@ -1,24 +1,24 @@
-<p align="center"><img src="./hero.svg" width="100%" alt="Mathesh T, aspiring SOC analyst. B.E. CSE Cyber Security, 2024–2028, CGPA 7.70. 1st place Mirage CTF, 150+ picoCTF challenges."></p>
+<p align="center"><img src="./hero.svg" width="100%" alt="Mathesh T — SOC Analyst & Detection Engineer Terminal HUD"></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=18&duration=2500&pause=700&color=27E8FF&center=true&vCenter=true&width=860&lines=EPISODE+01+%2F%2F+SOC+ANALYST+%26+DETECTION+ENGINEER;ULTIMATE+%2F%2F+MCP+SECURITY+COPILOT+%E2%80%A2+AEGISFORENSIC+AI;RANKED+%2F%2F+1ST+MIRAGE+CTF+%E2%80%A2+150%2B+PICOCTF+FLAGS;STATUS+%2F%2F+B.E.+CSE+CYBER+SECURITY+(CGPA+7.70)" alt="Animated Anime Cyber HUD" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=18&duration=2500&pause=700&color=A3FF12&center=true&vCenter=true&width=880&lines=root%40mathesh%3A~%24+whoami+%2F%2F+SOC+ANALYST+%26+DETECTION+ENGINEER;root%40mathesh%3A~%24+./deploy+--mcp-security-copilot+--aegis-forensic-ai;root%40mathesh%3A~%24+cat+%2Fetc%2Fctf_rank+%2F%2F+1ST+MIRAGE+CTF+%E2%80%A2+150%2B+PICOCTF;root%40mathesh%3A~%24+status+%2F%2F+B.E.+CSE+CYBER+SECURITY+(CGPA+7.70)" alt="Terminal Command Typing HUD" />
 </p>
 
 <p align="center">
-  <a href="https://mathesht.github.io/MatheshT/"><img src="https://img.shields.io/badge/3D_PORTFOLIO-27e8ff?style=for-the-badge&logo=googlechrome&logoColor=070420" alt="3D Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/mathesh-t-664112339/"><img src="https://img.shields.io/badge/LINKEDIN-ff4f8b?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:matheshrmd@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ffd23f?style=for-the-badge&logo=gmail&logoColor=070420" alt="Email"/></a>
+  <a href="https://mathesht.github.io/MatheshT/"><img src="https://img.shields.io/badge/3D_PORTFOLIO-0D1117?style=for-the-badge&logo=googlechrome&logoColor=A3FF12&color=A3FF12&labelColor=0D1117" alt="3D Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/mathesh-t-664112339/"><img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=E6EDF3&color=E6EDF3&labelColor=0D1117" alt="LinkedIn"/></a>
+  <a href="mailto:matheshrmd@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=A3FF12&color=E6EDF3&labelColor=0D1117" alt="Email"/></a>
 </p>
 
 <p align="center"><img src="./bento.svg" width="100%" alt="150+ picoCTF challenges, MCP Security Copilot, AegisForensic AI, Data Protector"></p>
 
 <p align="center"><img src="https://skillicons.dev/icons?i=kali,ubuntu,linux,python,bash,js,fastapi,react,docker,git&perline=10" alt="Kali, Ubuntu, Linux, Python, Bash, JavaScript, FastAPI, React, Docker, Git"></p>
 
-<p align="center"><img src="./anime-arsenal.svg" width="100%" alt="Security Stack and Specialization HUD"></p>
+<p align="center"><img src="./anime-arsenal.svg" width="100%" alt="Security Stack and Specialization Terminal HUD"></p>
 
 <p align="center"><img src="./anime-divider.svg" width="100%" alt="Story Arcs and Security Arsenal"></p>
 
-<p align="center"><img src="./anime-arcs.svg" width="100%" alt="Anime Story Arcs Episode Grid"></p>
+<p align="center"><img src="./anime-arcs.svg" width="100%" alt="Terminal Story Arcs Episode Grid"></p>
 
 ## ⚔️ EPISODE I — GEAR FORGED (FLAGSHIP PROJECTS)
 
@@ -66,12 +66,12 @@
 ## 📡 EPISODE V — LIVE TELEMETRY & STATS
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MatheshT&show_icons=true&theme=synthwave&hide_border=true&count_private=true" width="48%" alt="Mathesh's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MatheshT&theme=synthwave&hide_border=true" width="48%" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MatheshT&show_icons=true&hide_border=false&bg_color=0D1117&border_color=E6EDF3&title_color=A3FF12&icon_color=A3FF12&text_color=E6EDF3&count_private=true" width="48%" alt="Mathesh's GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MatheshT&hide_border=false&background=0D1117&border=E6EDF3&stroke=E6EDF3&ring=A3FF12&fire=A3FF12&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=A3FF12&sideLabels=8C8C8C&dates=8C8C8C" width="48%" alt="GitHub Streak" />
 </p>
 
 ## 🌙 FILLER EPISODE — OFF THE CLOCK
 
 Competitive chess, science fiction, and post-quantum cryptography. Based in Ramanathapuram & Coimbatore, Tamil Nadu, India — fluent in Tamil and English.
 
-<p align="center"><img src="./anime-outro.svg" width="100%" alt="To Be Continued — Mathesh T"></p>
+<p align="center"><img src="./anime-outro.svg" width="100%" alt="Session Ready — Mathesh T"></p>
