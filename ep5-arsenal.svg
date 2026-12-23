@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" font-family="Trebuchet MS,Verdana,sans-serif">
+  <style>
+    .scan { animation: scanX 4.5s linear infinite; }
+    .pulse { animation: pDot 2.1s ease-in-out infinite; }
+    @keyframes scanX { 0% { transform: translateX(-200px); } 100% { transform: translateX(940px); } }
+    @keyframes pDot { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="e5Bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070420"/><stop offset="100%" stop-color="#1e0e47"/>
+    </linearGradient>
+    <linearGradient id="e5Scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#27e8ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#27e8ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffd23f" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="e5Clip"><rect width="900" height="176" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#e5Clip)">
+    <rect width="900" height="176" fill="url(#e5Bg)"/>
+    <rect x="2" y="2" width="896" height="172" rx="12" fill="none" stroke="#27e8ff" stroke-opacity="0.5" stroke-width="2"/>
+    <rect class="scan" x="0" y="0" width="200" height="2.5" fill="url(#e5Scan)"/>
+    <circle class="pulse" cx="26" cy="24" r="5" fill="#27e8ff"/>
+    <text x="42" y="29" fill="#27e8ff" font-size="13" font-weight="800" letter-spacing="2">📜 EPISODE V — PLAYBOOKS, DETECTION RULES &amp; TOOLING</text>
+    <g font-size="11.5">
+      <rect x="18" y="44" width="424" height="52" rx="8" fill="#130b38" stroke="#27e8ff" stroke-width="1.4"/>
+      <text x="32" y="66" fill="#27e8ff" font-weight="800">Operations &amp; Defense</text>
+      <text x="32" y="84" fill="#c9c2e8" font-size="10.5">SOC Playbooks (10) · Detection Engineering (Sigma, Wazuh, MITRE) · Cloud Security (3)</text>
+
+      <rect x="458" y="44" width="424" height="52" rx="8" fill="#130b38" stroke="#ff4fd8" stroke-width="1.4"/>
+      <text x="472" y="66" fill="#ff9de6" font-weight="800">Offensive &amp; Analysis</text>
+      <text x="472" y="84" fill="#c9c2e8" font-size="10.5">VAPT Assessments (5) · CTF Write-ups (9) · Reverse Engineering (3)</text>
+
+      <rect x="18" y="108" width="424" height="52" rx="8" fill="#130b38" stroke="#ffd23f" stroke-width="1.4"/>
+      <text x="32" y="130" fill="#ffd23f" font-weight="800">Forensics &amp; Crypto</text>
+      <text x="32" y="148" fill="#c9c2e8" font-size="10.5">AegisForensic AI Specs (6) · Cryptography (2) · AES-GCM Analysis</text>
+
+      <rect x="458" y="108" width="424" height="52" rx="8" fill="#130b38" stroke="#27e8ff" stroke-width="1.4"/>
+      <text x="472" y="130" fill="#27e8ff" font-weight="800">Code &amp; Research</text>
+      <text x="472" y="148" fill="#c9c2e8" font-size="10.5">Defensive Python Scripts (7) · Unit Tests (7 modules) · Research Logs (5) · Catalog</text>
+    </g>
+  </g>
+</svg>
