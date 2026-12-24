@@ -66,7 +66,7 @@
 ## 📡 EPISODE V — LIVE TELEMETRY & STATS
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MatheshT&show_icons=true&hide_border=false&bg_color=0D1117&border_color=E6EDF3&title_color=A3FF12&icon_color=A3FF12&text_color=E6EDF3&count_private=true" width="48%" alt="Mathesh's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MatheshT&show_icons=true&hide_rank=true&hide_border=false&bg_color=0D1117&border_color=E6EDF3&title_color=A3FF12&icon_color=A3FF12&text_color=E6EDF3&count_private=true" width="48%" alt="Mathesh's GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=MatheshT&hide_border=false&background=0D1117&border=E6EDF3&stroke=E6EDF3&ring=A3FF12&fire=A3FF12&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=A3FF12&sideLabels=8C8C8C&dates=8C8C8C" width="48%" alt="GitHub Streak" />
 </p>
 
